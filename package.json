@@ -1,0 +1,23 @@
+{
+  "name": "personal-website",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "dev:tw": "npx @tailwindcss/cli -i ./style.css -o ./dist/global.css --watch",
+    "build:tw": "npx @tailwindcss/cli -i ./style.css -o ./dist/global.css --minify",
+    "dev": "npx webpack ./script.js --watch",
+    "build": "npx webpack ./script.js --mode=production"
+  },
+  "author": "",
+  "type": "module",
+  "devDependencies": {
+    "webpack": "^5.106.1",
+    "webpack-cli": "^7.0.2"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "animejs": "^4.3.6",
+    "tailwindcss": "^4.2.2"
+  }
+}
